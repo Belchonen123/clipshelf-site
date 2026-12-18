@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clipshelf: a shelf for everything you copy</title>
+<meta name="description" content="Clipshelf is an Android clipboard and screenshot manager that works entirely on your phone.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { color-scheme: light dark; --paper: #F1F3F6; --card: #FFFFFF; --ink: #14213D; --ink2: #5A6679; --line: #D3D9E2; --marker: #FFD60A; }
+  @media (prefers-color-scheme: dark) { :root { --paper: #0D1524; --card: #162036; --ink: #E9EEF8; --ink2: #9AA6BC; --line: #2B3852; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  img { width: 72px; height: 72px; border-radius: 18px; display: block; }
+  h1 { font: 700 2.6rem/1.08 "Roboto Condensed", "Arial Narrow", system-ui, sans-serif; margin: 1.5rem 0 .6rem; }
+  .lede { color: var(--ink2); font-size: 1.15rem; margin: 0 0 2rem; }
+  .menu { display: inline-flex; gap: .2rem; padding: .35rem; background: var(--card); border: 1px solid var(--line); border-radius: 10px; font-weight: 600; }
+  .menu span { padding: .45rem .7rem; color: var(--ink2); border-radius: 6px; }
+  .menu .ours { background: var(--marker); color: #14213D; }
+  .sample { margin: .7rem 0 2.4rem; color: var(--ink2); }
+  .sample mark { background: color-mix(in srgb, var(--marker) 55%, transparent); color: var(--ink); padding: 0 .15rem; }
+  ul { list-style: none; padding: 0; margin: 0 0 2.4rem; }
+  li { background: var(--card); border: 1px solid var(--line); border-left: 6px solid var(--c); border-radius: 6px; padding: .8rem 1rem; margin: 0 0 .5rem; }
+  li strong { display: block; }
+  li span { color: var(--ink2); }
+  footer { color: var(--ink2); border-top: 2px solid var(--ink); padding-top: 1rem; }
+  a { color: inherit; }
+  a:focus-visible { outline: 3px solid var(--marker); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon.png" alt="Clipshelf icon: three book spines on a shelf">
+  <h1>A shelf for everything you copy</h1>
+  <p class="lede">Clipshelf is an Android app that keeps the text, links and screenshots you want to use again, and puts them back on your clipboard in one tap.</p>
+
+  <div class="menu" aria-label="The text menu on Android, with Clipshelf's entry"><span>Copy</span><span>Share</span><span class="ours">Save to Clipshelf</span></div>
+  <p class="sample">Meet at <mark>14 Harbour Lane, 6:30</mark> tonight</p>
+
+  <ul>
+    <li style="--c:#2F6FED"><strong>Save from anywhere</strong><span>Hold down on text and choose Save to Clipshelf, share to it, or tap the Quick Settings tile or a home screen widget.</span></li>
+    <li style="--c:#7A5AF8"><strong>Sorted for you</strong><span>Links, text, code, contacts, colours and numbers each get their own colour and their own actions.</span></li>
+    <li style="--c:#E5487D"><strong>Screenshots too</strong><span>Link your Screenshots folder, then mark up, cover what is private, and share.</span></li>
+    <li style="--c:#D92D20"><strong>Private by design</strong><span>The app has no internet permission. Nothing you save leaves your phone. No account, no ads.</span></li>
+  </ul>
+
+  <footer>Clipshelf is being prepared for Google Play. <a href="privacy.html">Privacy policy</a></footer>
+</main>
+</body>
+</html>
